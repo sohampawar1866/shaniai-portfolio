@@ -14,7 +14,7 @@ const projects = [
   },
   {
     title: "HookSmith",
-    description: "A scaffolding tool for Web3 devs — paste your ABI JSON and get a full Next.js project with Wagmi, Viem, RainbowKit, and type-safe custom hooks.",
+    description: "A scaffolding tool for Web3 devs - paste your ABI JSON and get a full Next.js project with Wagmi, Viem, RainbowKit, and type-safe custom hooks.",
     liveUrl: "https://www.linkedin.com/feed/update/urn:li:activity:7405501027350831104/",
     image: hooksmithImg,
   },
@@ -54,9 +54,9 @@ const FeaturedWorksSection = () => {
             <div
               key={i}
               data-stagger
-              className="scroll-scale min-w-[85vw] sm:min-w-[300px] md:min-w-[380px] snap-center bg-card rounded-xl border border-border overflow-hidden group hover:border-primary/50 transition-all duration-500"
+              className="scroll-scale w-[85vw] sm:w-[350px] md:w-[400px] h-full flex flex-col snap-center bg-card rounded-xl border border-border overflow-hidden group hover:border-primary/50 transition-all duration-500"
             >
-              <div className="h-48 bg-secondary flex items-center justify-center overflow-hidden">
+              <div className="h-48 bg-secondary flex items-center justify-center overflow-hidden shrink-0">
                 {project.image ? (
                   <img
                     src={project.image}
@@ -68,19 +68,21 @@ const FeaturedWorksSection = () => {
                 )}
               </div>
 
-              <div className="p-5 md:p-6">
+              <div className="p-5 md:p-6 flex flex-col flex-grow">
                 <h3 className="text-xl font-bold font-display mb-2 group-hover:text-primary transition-colors">
                   {project.title}
                 </h3>
-                <p className="text-muted-foreground text-sm mb-4 line-clamp-2">
+                <p className="text-muted-foreground text-sm mb-4 line-clamp-3">
                   {project.description}
                 </p>
-                <a
-                  href={project.liveUrl}
-                  className="inline-flex items-center gap-2 text-primary text-sm font-medium hover:gap-3 transition-all duration-300"
-                >
-                  View live <ExternalLink size={14} />
-                </a>
+                <div className="mt-auto">
+                  <a
+                    href={project.liveUrl}
+                    className="inline-flex items-center gap-2 text-primary text-sm font-medium hover:gap-3 transition-all duration-300"
+                  >
+                    View live <ExternalLink size={14} />
+                  </a>
+                </div>
               </div>
             </div>
           ))}
