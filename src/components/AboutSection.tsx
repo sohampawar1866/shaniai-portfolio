@@ -38,7 +38,7 @@ const AboutSection = () => {
             <p className="text-muted-foreground text-lg leading-relaxed max-w-xl">
               I'm a passionate Full Stack MERN developer with a keen eye for design and a love for
               building scalable, performant web applications. From crafting pixel-perfect UIs with
-              React to architecting robust backends with Node.js, Express, and MongoDB — I bring
+              React to architecting robust backends with Node.js, Express, and MongoDB - I bring
               ideas to life with clean code and modern technologies.
             </p>
           </div>
