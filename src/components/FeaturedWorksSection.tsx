@@ -8,7 +8,7 @@ import sentinelImg from "@/assets/projects/sentinel.png";
 const projects = [
   {
     title: "IIITN Campus App",
-    description: "A comprehensive campus application for IIIT Nagpur students, streamlining campus life and resources.",
+    description: "A comprehensive campus application for IIIT Nagpur students, streamlining access to our campus's facilites, events and resources.",
     liveUrl: "https://iiitn.shaniai.tech",
     image: null,
   },
