@@ -2,7 +2,7 @@ import { ExternalLink } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import FloatingCube from "./FloatingCube";
 
-import hooksmithImg from "@/assets/projects/hooksmith.jpeg";
+import hooksmithImg from "@/assets/projects/hooksmith.png";
 import sentinelImg from "@/assets/projects/sentinel.png";
 
 const projects = [
