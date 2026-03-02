@@ -54,10 +54,13 @@ const HeroSection = () => {
           </p>
 
           <a
-            href="#about"
-            className="inline-block bg-primary text-primary-foreground px-6 py-2 md:px-8 md:py-3 text-sm md:text-base rounded-lg font-medium hover:bg-primary/80 transition-all duration-300 hover:scale-105 animate-[fade-in_0.8s_ease-out_0.8s_both]"
+            href="https://buymeacoffee.com/sohampawar"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 border border-primary text-primary px-6 py-2 md:px-8 md:py-3 text-sm md:text-base rounded-lg font-medium hover:bg-primary/10 transition-all duration-300 hover:scale-105 animate-[fade-in_0.8s_ease-out_0.8s_both]"
           >
-            Learn more
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+            Buy me a coffee
           </a>
         </div>
 
